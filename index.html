@@ -3,11 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mon site</title>
+  <title>Tableau de bord — Mon site</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Bonjour le monde</h1>
-  <p>Mon premier site sur GitHub Pages.</p>
+  <header class="site-header">
+    <span class="badge">En ligne</span>
+    <h1>Mon site sur GitHub Pages</h1>
+    <p class="subtitle">Exemple complet utilisant tes variables CSS de thème.</p>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Panneau principal</h2>
+      <p>
+        Ce bloc utilise <code class="highlight-cyan">var(--panel)</code> pour son fond et
+        <code class="highlight-cyan">var(--ink)</code> pour la couleur du texte.
+      </p>
+      <a class="cta-link" href="#details">Voir les détails</a>
+    </section>
+
+    <section id="details" class="panel panel-alert">
+      <h2>Point d'attention</h2>
+      <p>
+        Cet encadré met en valeur un repère visuel grâce à la variable
+        <code class="highlight-signal">var(--signal)</code>.
+      </p>
+    </section>
+  </main>
 </body>
 </html>
