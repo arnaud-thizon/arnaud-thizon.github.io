@@ -1,7 +1,15 @@
+:root {
+  --bg: #0d58baa8;
+  --ink: #eaf3ff;
+  --ink-dim: #a8bfdd;
+}
+
 body {
   font-family: system-ui, sans-serif;
   max-width: 800px;
   margin: 2rem auto;
+  background: var(--bg);
+  color: var(--ink);
   padding: 0 1rem;
   line-height: 1.6;
 }
