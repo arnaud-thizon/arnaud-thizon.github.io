@@ -70,6 +70,14 @@ h1 {
   padding: 1.5rem;
 }
 
+.panel-mini {
+  background: var(--signal);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 1.5rem;
+
+}
+
 .panel-alert {
   border-color: var(--signal);
 }
